@@ -1,0 +1,23 @@
+font=Iosevka Nerd Font 17
+width=350
+height=150
+margin=10
+padding=15
+icons=0
+max-icon-size=64
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#b4befe
+border-size=2
+border-radius=0
+default-timeout=3000
+
+[urgency=low]
+border-color=#88C0D0
+
+[urgency=normal]
+border-color=#88C0D0
+
+[urgency=critical]
+border-color=#BF616A
+default-timeout=0

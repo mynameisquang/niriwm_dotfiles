@@ -1,0 +1,29 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 28,
+    "modules-left": ["niri/workspaces"],
+    "modules-right": ["custom/ac_status", "battery", "clock"],
+
+    "niri/workspaces": {
+        "format": "{index}",
+        "all-outputs": true
+    },
+
+    "custom/ac_status": {
+        "exec": "cat /sys/class/power_supply/AC*/online 2>/dev/null | grep -q 1 && echo 'AC: ON' || echo 'AC: OFF'",
+        "interval": 5,
+        "format": "{}"
+    },
+
+    "battery": {
+        "format": "{capacity}%",
+        "format-charging": "{capacity}%",
+        "interval": 300
+    },
+
+    "clock": {
+        "format": "{:%d-%m-%Y  %H:%M}",
+        "tooltip": false
+    }
+}
